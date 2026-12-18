@@ -1,0 +1,34 @@
+{
+  "_meta": { "name": "Español" },
+  "screen": {
+    "choose_button": "Elige un botón"
+  },
+  "app": {
+    "name": "Tile de botones HA",
+    "summary": "Pulsa botones de Home Assistant, elige un fondo pastel y colorea la tile según el nombre de la entidad.",
+    "tile_name": "Botón",
+    "tile_example": "Un botón de Home Assistant",
+    "group_name_colors": "Colores por nombre",
+    "match_name_1": "Nombre coincidente 1",
+    "match_name_2": "Nombre coincidente 2",
+    "match_name_3": "Nombre coincidente 3",
+    "match_name_4": "Nombre coincidente 4",
+    "match_name_hint": "Nombre exacto y sensible a mayúsculas de Home Assistant. Déjalo vacío para desactivar esta regla.",
+    "invert_match": "Invertir coincidencia",
+    "invert_match_hint": "Actívalo para que la regla se aplique cuando el nombre de la entidad sea distinto al texto indicado.",
+    "match_color_1": "Color 1",
+    "match_color_2": "Color 2",
+    "match_color_3": "Color 3",
+    "match_color_4": "Color 4",
+    "match_color_hint": "Color de la tile cuando se cumple esta regla.",
+    "color_red": "Rojo",
+    "color_orange": "Naranja",
+    "color_yellow": "Amarillo",
+    "color_green": "Verde",
+    "color_mint": "Menta",
+    "color_blue": "Azul",
+    "color_purple": "Morado",
+    "color_pink": "Rosa",
+    "color_gray": "Gris"
+  }
+}

@@ -1,0 +1,33 @@
+# Preview matched and inverted colours, the no-match fallback, and Home Assistant icons from Tessera's curated set.
+tiles:
+  - tile: button
+    entity: button.movie_night
+    options: { match_name_1: "Movie night", match_color_1: purple }
+  - tile: button
+    entity: button.good_morning
+    options: { match_name_1: "Good morning", match_color_1: yellow }
+  - tile: button
+    entity: button.doorbell_test
+    options: { match_name_1: "Doorbell test", match_color_1: red }
+  - tile: button
+    entity: button.lights_off
+    options: { match_name_1: "Some other name", match_not_1: true, match_color_1: red }
+  - tile: button
+    entity: button.recessed_spots
+
+states:
+  button.movie_night:
+    state: "unknown"
+    attributes: { friendly_name: "Movie night", icon: "mdi:movie-open" }
+  button.good_morning:
+    state: "unknown"
+    attributes: { friendly_name: "Good morning", icon: "mdi:weather-sunny" }
+  button.doorbell_test:
+    state: "unknown"
+    attributes: { friendly_name: "Doorbell test", icon: "mdi:doorbell" }
+  button.lights_off:
+    state: "unknown"
+    attributes: { friendly_name: "Lights off", icon: "mdi:lightbulb-off" }
+  button.recessed_spots:
+    state: "unknown"
+    attributes: { friendly_name: "Recessed spots", icon: "mdi:light-recessed" }

@@ -1,0 +1,34 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {
+    "choose_button": "Choose a button"
+  },
+  "app": {
+    "name": "HA Button Tile",
+    "summary": "Press Home Assistant buttons, choose a pastel background, and colour the tile by the entity name.",
+    "tile_name": "Button",
+    "tile_example": "A Home Assistant button",
+    "group_name_colors": "Colours by name",
+    "match_name_1": "Name to match 1",
+    "match_name_2": "Name to match 2",
+    "match_name_3": "Name to match 3",
+    "match_name_4": "Name to match 4",
+    "match_name_hint": "Exact, case-sensitive name from Home Assistant. Leave blank to disable this rule.",
+    "invert_match": "Invert match",
+    "invert_match_hint": "When enabled, this rule applies when the entity name differs from the text above.",
+    "match_color_1": "Colour 1",
+    "match_color_2": "Colour 2",
+    "match_color_3": "Colour 3",
+    "match_color_4": "Colour 4",
+    "match_color_hint": "Tile colour to use when this rule applies.",
+    "color_red": "Red",
+    "color_orange": "Orange",
+    "color_yellow": "Yellow",
+    "color_green": "Green",
+    "color_mint": "Mint",
+    "color_blue": "Blue",
+    "color_purple": "Purple",
+    "color_pink": "Pink",
+    "color_gray": "Gray"
+  }
+}

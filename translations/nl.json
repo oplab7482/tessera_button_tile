@@ -1,0 +1,34 @@
+{
+  "_meta": { "name": "Nederlands" },
+  "screen": {
+    "choose_button": "Kies een knop"
+  },
+  "app": {
+    "name": "HA-knoptegel",
+    "summary": "Bedien Home Assistant-knoppen, kies een pastelkleur als achtergrond en kleur de tegel op basis van de entiteitsnaam.",
+    "tile_name": "Knop",
+    "tile_example": "Een Home Assistant-knop",
+    "group_name_colors": "Kleuren op naam",
+    "match_name_1": "Naam om te vergelijken 1",
+    "match_name_2": "Naam om te vergelijken 2",
+    "match_name_3": "Naam om te vergelijken 3",
+    "match_name_4": "Naam om te vergelijken 4",
+    "match_name_hint": "Exacte, hoofdlettergevoelige naam uit Home Assistant. Laat leeg om deze regel uit te schakelen.",
+    "invert_match": "Vergelijking omkeren",
+    "invert_match_hint": "Schakel dit in om deze regel toe te passen wanneer de entiteitsnaam anders is dan de tekst hierboven.",
+    "match_color_1": "Kleur 1",
+    "match_color_2": "Kleur 2",
+    "match_color_3": "Kleur 3",
+    "match_color_4": "Kleur 4",
+    "match_color_hint": "Tegelkleur die wordt gebruikt wanneer deze regel geldt.",
+    "color_red": "Rood",
+    "color_orange": "Oranje",
+    "color_yellow": "Geel",
+    "color_green": "Groen",
+    "color_mint": "Mint",
+    "color_blue": "Blauw",
+    "color_purple": "Paars",
+    "color_pink": "Roze",
+    "color_gray": "Grijs"
+  }
+}

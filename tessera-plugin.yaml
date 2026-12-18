@@ -1,0 +1,72 @@
+# A tile for a Home Assistant button entity, with optional tile colours matched to its name.
+id: tessera_button_tile
+version: 0.3.0
+api: "0.30"
+icon: gesture-tap-button
+maintainer: oplab7482
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 12
+
+permissions:
+  home_assistant_actions: [button.press]
+
+tiles:
+  - id: button
+    name: tile_name
+    icon: gesture-tap-button
+    sizes: { min: 1x1, max: 2x2 }
+    memory: 500
+    domains: [button]
+    attributes: [icon]
+    example: tile_example
+    options:
+      - { id: match_name_1, kind: text, default: "", group: group_name_colors, label: match_name_1, hint: match_name_hint }
+      - { id: match_not_1, kind: toggle, default: false, group: group_name_colors, label: invert_match, hint: invert_match_hint }
+      - id: match_color_1
+        kind: choice
+        default: red
+        group: group_name_colors
+        label: match_color_1
+        hint: match_color_hint
+        choices: &colors
+          - { value: red, label: color_red }
+          - { value: orange, label: color_orange }
+          - { value: yellow, label: color_yellow }
+          - { value: green, label: color_green }
+          - { value: mint, label: color_mint }
+          - { value: blue, label: color_blue }
+          - { value: purple, label: color_purple }
+          - { value: pink, label: color_pink }
+          - { value: gray, label: color_gray }
+      - { id: match_name_2, kind: text, default: "", group: group_name_colors, label: match_name_2, hint: match_name_hint }
+      - { id: match_not_2, kind: toggle, default: false, group: group_name_colors, label: invert_match, hint: invert_match_hint }
+      - id: match_color_2
+        kind: choice
+        default: orange
+        group: group_name_colors
+        label: match_color_2
+        hint: match_color_hint
+        choices: *colors
+      - { id: match_name_3, kind: text, default: "", group: group_name_colors, label: match_name_3, hint: match_name_hint }
+      - { id: match_not_3, kind: toggle, default: false, group: group_name_colors, label: invert_match, hint: invert_match_hint }
+      - id: match_color_3
+        kind: choice
+        default: yellow
+        group: group_name_colors
+        label: match_color_3
+        hint: match_color_hint
+        choices: *colors
+      - { id: match_name_4, kind: text, default: "", group: group_name_colors, label: match_name_4, hint: match_name_hint }
+      - { id: match_not_4, kind: toggle, default: false, group: group_name_colors, label: invert_match, hint: invert_match_hint }
+      - id: match_color_4
+        kind: choice
+        default: green
+        group: group_name_colors
+        label: match_color_4
+        hint: match_color_hint
+        choices: *colors
